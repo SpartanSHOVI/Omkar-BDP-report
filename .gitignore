@@ -1,0 +1,50 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets and environment
+.env
+secrets.toml
+*.pem
+*.key
+*.crt
+
+# Logs
+*.log
+
+# Ignore Python virtual environment activation scripts
+.venv/Activate.ps1
+.venv/Scripts/
+.venv/Lib/
+.venv/pyvenv.cfg
